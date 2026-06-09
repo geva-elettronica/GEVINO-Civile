@@ -1,0 +1,25 @@
+# GEVINO Civile
+
+> GEVINO Civile is an affordable, Arduino Zero compatible PLC for home and building automation, built around the Microchip SAMD21 (32-bit ARM Cortex-M0+, 48 MHz, 256 KB flash, 32 KB RAM). It provides 3 relays (250 VAC / 30 VDC, 5 A, expandable to 7 outputs), 4 digital 12 V inputs, an RS485 bus, M-Bus, a micro-SD slot, 5 serial ports and optional Ethernet / Wi-Fi (ESP01) / Bluetooth / SIM800 cellular modem / RTC / OLED modules. It is designed and manufactured by GEVA Elettronica (Italy) and is programmed with the Arduino IDE (Arduino SAMD core), Cursor or OpenPLC.
+
+This repository contains a single-header Arduino support library, ready-to-flash examples, the hardware manual (PDF), and a programming guide written specifically for LLMs and AI coding agents.
+
+## Documentation
+- [README](README.md): full product overview, technical specifications, complete pin map, hardware revisions (v1.4 / v1.2), installation and quick start.
+- [AGENTS.md](AGENTS.md): programming guide for LLMs and AI coding agents — non-blocking state-machine style, the 5 serial ports, RS485 + Modbus, M-Bus, SIM800/ESP01 modems, Ethernet (W5500), SD (SdFat), flash-as-EEPROM (FlashStorage), RTC/FRAM, OLED (U8g2), the non-blocking ADC and Timer, and HTML web-UI conventions.
+
+## Library
+- [src/gevino_civile_io.h](src/gevino_civile_io.h): the single, self-contained library header — pin/I-O macros, the extra SERCOM UARTs (Serial2/Serial3), board setup, SAMD21 ADC helpers and the Timer class. A `for_v1_2` define switches the RS485 transmit-enable pin for the older v1.2 hardware. When unsure of a name or pin, read this file.
+- [keywords.txt](keywords.txt): Arduino IDE syntax highlighting.
+- [library.properties](library.properties): Arduino library metadata.
+
+## Examples
+- [GEVINO_Civile](examples/GEVINO_Civile/GEVINO_Civile.ino): full factory test (inputs, relays, RS485, M-Bus, SIM800, ESP01, Ethernet, RTC, FRAM, SD).
+- [Timer](examples/Timer/Timer.ino): non-blocking blink of an LED and a relay using the Timer class.
+- [Oled_Display](examples/Oled_Display/Oled_Display.ino): drawing on the optional OLED display with U8g2.
+
+## Hardware documentation
+- [docs/](docs/): hardware manual (PDF) and CE declaration.
+
+## Optional
+- Manufacturer: GEVA Elettronica — https://www.gevaelettronica.it (info@gevaelettronica.it)

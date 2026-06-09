@@ -1,0 +1,76 @@
+#######################################
+# Syntax Coloring Map for GEVINO Civile
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+Timer	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+gevino_io_setup	KEYWORD2
+testLeds	KEYWORD2
+analogReadExtended	KEYWORD2
+analogGain	KEYWORD2
+analogReference2	KEYWORD2
+analogReferenceCompensation	KEYWORD2
+analogCalibrate	KEYWORD2
+analogPrescaler	KEYWORD2
+analogReset	KEYWORD2
+analogDifferential	KEYWORD2
+analogDifferentialRaw	KEYWORD2
+reset	KEYWORD2
+stato	KEYWORD2
+fronte	KEYWORD2
+tempo	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+In1	LITERAL1
+In2	LITERAL1
+In3	LITERAL1
+In4	LITERAL1
+K1	LITERAL1
+K2	LITERAL1
+K3	LITERAL1
+K4	LITERAL1
+K5	LITERAL1
+K6	LITERAL1
+K7	LITERAL1
+setK1	LITERAL1
+resK1	LITERAL1
+setK2	LITERAL1
+resK2	LITERAL1
+setK3	LITERAL1
+resK3	LITERAL1
+setK4	LITERAL1
+resK4	LITERAL1
+setK5	LITERAL1
+resK5	LITERAL1
+setK6	LITERAL1
+resK6	LITERAL1
+setK7	LITERAL1
+resK7	LITERAL1
+setLed	LITERAL1
+resLed	LITERAL1
+setLedRx	LITERAL1
+resLedRx	LITERAL1
+setLedTx	LITERAL1
+resLedTx	LITERAL1
+set_RS485_TxEn	LITERAL1
+res_RS485_TxEn	LITERAL1
+setResSim800	LITERAL1
+resResSim800	LITERAL1
+Rs485_TxEn	LITERAL1
+ResSim800	LITERAL1
+ETH_CS	LITERAL1
+SD_CS	LITERAL1
+Mbus_Bt_Tx	LITERAL1
+Mbus_Bt_Rx	LITERAL1
+for_v1_2	LITERAL1
