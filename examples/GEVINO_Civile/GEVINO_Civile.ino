@@ -86,6 +86,10 @@ void setup() {
   Timer = millis();
   while(millis() - Timer < 500) SerialCopy();
 
+  Serial2.println("AT+CSQ");
+  Timer = millis();
+  while(millis() - Timer < 500) SerialCopy();
+
   #ifdef A7670E_Test
   do {
     SIM800L.println("AT+CREG?");
