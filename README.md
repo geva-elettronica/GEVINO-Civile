@@ -1,5 +1,7 @@
 # GEVINO Civile
 
+![GEVINO Civile](images/GEVINO_Civile.png)
+
 **GEVINO Civile** is an affordable, Arduino-compatible **PLC for home and building automation**,
 built around the Microchip **SAMD21** microcontroller (32-bit ARM Cortex-M0+). It is **Arduino Zero
 compatible**, so you program it with the standard Arduino IDE / Arduino SAMD core (it also works
